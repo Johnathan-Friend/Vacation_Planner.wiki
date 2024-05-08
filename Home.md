@@ -2,11 +2,11 @@ Welcome to the Vacation_Planner wiki!
 
 ## Authors:
 
-* Johnathan Friend (jtf8100@uncw.edu) 
-* Alvaro Sanchez (ajs1696@uncw.edu) 
-* Aidan O'Brien (aobrienapex@gmail.com) 
-* Josh Dowell (jmd7344@uncw.edu) 
-* Bryce Loui (louibryce61@gmail.com) 
+* Project Manager: Johnathan Friend (jtf8100@uncw.edu) 
+* Lead Developer: Alvaro Sanchez (ajs1696@uncw.edu) 
+* Developer: Aidan O'Brien (aobrienapex@gmail.com) 
+* Developer: Josh Dowell (jmd7344@uncw.edu) 
+* Developer: Bryce Loui (louibryce61@gmail.com) 
 
 ## Purpose: 
 
